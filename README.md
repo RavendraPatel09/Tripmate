@@ -157,4 +157,4 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 **Ravendra Patel**
 GitHub: [@RavendraPatel09](https://github.com/RavendraPatel09)
-Project Link: [https://github.com/RavendraPatel09/Tripmate](https://github.com/RavendraPatel09/Tripmate)
+Project Link: [https://github.com/RavendraPatel09/Tripmate](https://github.com/RavendraPatel09/Tripmate)           
